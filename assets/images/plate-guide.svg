@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+<title id="title">Balanced plate guide</title><desc id="desc">Half vegetables and fruit, one quarter whole grains, one quarter protein foods.</desc>
+<circle cx="190" cy="175" r="145" fill="#fff" stroke="#dce4d8" stroke-width="10"/>
+<path d="M190 40A135 135 0 0 1 190 310Z" fill="#78aa72"/>
+<path d="M190 40A135 135 0 0 0 55 175H190Z" fill="#e7bd65"/>
+<path d="M55 175A135 135 0 0 0 190 310V175Z" fill="#d47c59"/>
+<path d="M190 40V310M55 175H190" stroke="#fff" stroke-width="5"/>
+<g font-family="Arial,sans-serif" fill="#234335" font-size="15" font-weight="700"><text x="312" y="100">1/2 plate</text><text x="312" y="123" font-size="13" font-weight="400">Vegetables &amp; fruit</text><text x="312" y="190">1/4 plate</text><text x="312" y="213" font-size="13" font-weight="400">Whole grains</text><text x="312" y="280">1/4 plate</text><text x="312" y="303" font-size="13" font-weight="400">Protein foods</text></g>
+<g stroke="#78aa72" stroke-width="3" fill="none"><path d="M245 104h55M210 195h90M210 285h90"/></g>
+</svg>
