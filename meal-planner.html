@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Meal Planner - NutriWise</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">🥗</span>
+                <span>NutriWise</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="foods.html">Food Library</a></li>
+                <li><a href="nutrition.html">Balanced Diet</a></li>
+                <li><a href="meal-planner.html" class="active">Meal Planner</a></li>
+                <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+                <li>
+                    <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle colour theme" aria-pressed="false">🌙 Dark</button>
+                </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Interactive Daily Meal Planner</h1>
+                <p class="section-subtitle">
+                    Select nutritious foods to build your personalized daily schedule. Monitor approximate calories and macronutrients across Breakfast, Lunch, Dinner, and Snacks. Each selected food is added using the reference amount shown in the food library (usually 100 g or 100 ml).
+                </p>
+            </div>
+
+            <div class="filter-bar" style="margin-bottom: 24px;">
+                <div style="display: flex; gap: 12px; flex: 1; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 180px;">
+                        <label for="plannerSlotSelect" style="font-size: 0.82rem; margin-bottom: 4px;">Choose Meal Slot:</label>
+                        <select id="plannerSlotSelect">
+                            <option value="breakfast">🌅 Breakfast</option>
+                            <option value="lunch" selected>☀️ Lunch</option>
+                            <option value="dinner">🌙 Dinner</option>
+                            <option value="snacks">🍎 Snacks</option>
+                        </select>
+                    </div>
+                    <div style="flex: 2; min-width: 260px;">
+                        <label for="plannerFoodSelect" style="font-size: 0.82rem; margin-bottom: 4px;">Select Food (reference serving):</label>
+                        <select id="plannerFoodSelect">
+
+                        </select>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 10px; align-items: flex-end;">
+                    <button id="btnAddMeal" class="btn btn-primary btn-sm">+ Add to Slot</button>
+                    <button id="btnResetPlan" class="btn btn-secondary btn-sm">Reset All</button>
+                    <button id="btnPrintPlan" class="btn btn-secondary btn-sm" title="Print this Meal Plan">🖨️ Print</button>
+                </div>
+            </div>
+
+            <div id="mealPlannerContainer" class="planner-layout">
+
+                <div class="planner-slots">
+
+                    <div class="meal-slot">
+                        <div class="meal-slot-header">
+                            <span class="meal-slot-title">🌅 Breakfast</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Morning Energy</span>
+                        </div>
+                        <ul id="list-breakfast" class="meal-item-list"></ul>
+                    </div>
+
+                    <div class="meal-slot">
+                        <div class="meal-slot-header">
+                            <span class="meal-slot-title">☀️ Lunch</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Midday Sustenance</span>
+                        </div>
+                        <ul id="list-lunch" class="meal-item-list"></ul>
+                    </div>
+
+                    <div class="meal-slot">
+                        <div class="meal-slot-header">
+                            <span class="meal-slot-title">🌙 Dinner</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Light Recovery Meal</span>
+                        </div>
+                        <ul id="list-dinner" class="meal-item-list"></ul>
+                    </div>
+
+                    <div class="meal-slot">
+                        <div class="meal-slot-header">
+                            <span class="meal-slot-title">🍎 Healthy Snacks</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">Metabolic Boost</span>
+                        </div>
+                        <ul id="list-snacks" class="meal-item-list"></ul>
+                    </div>
+                </div>
+
+                <div class="planner-summary">
+                    <div class="card planner-summary-card">
+                        <h3 style="color: var(--primary); margin-bottom: 12px; font-size: 1.25rem;">Daily Nutrition Summary</h3>
+
+                        <div style="background-color: var(--primary-subtle); border-radius: 8px; padding: 14px; text-align: center; margin-bottom: 16px;">
+                            <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700;">Total Planned Calories</div>
+                            <div id="planTotalCalories" style="font-size: 2.2rem; font-weight: 800; color: var(--primary); margin: 4px 0;" aria-live="polite">1,370 kcal</div>
+                        </div>
+
+                        <div style="margin-bottom: 14px;">
+                            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px;">
+                                <span>Carbohydrates</span>
+                                <strong id="planTotalCarbs">0 g</strong>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px;">
+                                <span>Proteins</span>
+                                <strong id="planTotalProt">0 g</strong>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px;">
+                                <span>Fats</span>
+                                <strong id="planTotalFat">0 g</strong>
+                            </div>
+                        </div>
+
+                        <div class="macro-bar-container">
+                            <div style="font-size: 0.82rem; font-weight: 600; margin-bottom: 6px;">Share of energy from each macronutrient:</div>
+                            <div class="macro-bar">
+                                <div id="barCarbs" class="bar-carbs" style="width: 50%;"></div>
+                                <div id="barProt" class="bar-protein" style="width: 25%;"></div>
+                                <div id="barFat" class="bar-fat" style="width: 25%;"></div>
+                            </div>
+                            <div class="macro-legend">
+                                <span><span class="macro-dot" style="background-color: #3B82F6;"></span><span id="lblCarbsPct">Carbs: 50%</span></span>
+                                <span><span class="macro-dot" style="background-color: #10B981;"></span><span id="lblProtPct">Protein: 25%</span></span>
+                                <span><span class="macro-dot" style="background-color: #F59E0B;"></span><span id="lblFatPct">Fat: 25%</span></span>
+                            </div>
+                        </div>
+
+                        <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.82rem; color: var(--text-muted);">
+                            💡 Percentages are estimated from food energy (carbohydrate and protein: 4 kcal/g; fat: 9 kcal/g). They describe this plan, not a recommended target.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <strong>NutriWise</strong> - Nutrition & Healthy Eating Web Application
+                <p class="footer-academic">Department of Computer Science & Business Systems (CSBS)<br>Madhav Institute of Technology & Science (MITS), Gwalior (M.P.)</p>
+            </div>
+            <div>
+                <p>Student: <strong>Jay Jain</strong> (BTCB26O1028)</p>
+                <p>Mentor: <strong>Dr. Shradha Dubey</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

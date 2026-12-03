@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Library & Categories - NutriWise</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">🥗</span>
+                <span>NutriWise</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="foods.html" class="active">Food Library</a></li>
+                <li><a href="nutrition.html">Balanced Diet</a></li>
+                <li><a href="meal-planner.html">Meal Planner</a></li>
+                <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+                <li>
+                    <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle colour theme" aria-pressed="false">🌙 Dark</button>
+                </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Food Categories & Nutritional Information</h1>
+                <p class="section-subtitle">
+                    Explore everyday Indian and global nutritious foods. Filter by category, search by name, and check approximate calories, protein, carbohydrates, and fats per standard 100 g or 100 ml portion.
+                </p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="foodSearchInput" aria-label="Search foods by name, category, description, or nutrient value" placeholder="Search by food name, category, description, or nutrient value..." autocomplete="off">
+                </div>
+                <div class="category-pills" role="group" aria-label="Filter food categories">
+                    <button class="pill-btn active" data-category="all">All Foods</button>
+                    <button class="pill-btn" data-category="Grains">🌾 Grains</button>
+                    <button class="pill-btn" data-category="Fruits">🍎 Fruits</button>
+                    <button class="pill-btn" data-category="Vegetables">🥦 Vegetables</button>
+                    <button class="pill-btn" data-category="Protein">🍗 Protein</button>
+                    <button class="pill-btn" data-category="Dairy">🥛 Dairy</button>
+                </div>
+            </div>
+
+            <div id="foodGridContainer" class="food-grid">
+
+            </div>
+
+            <div class="xml-viewer-box">
+                <div class="xml-viewer-header">
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 4px;">XML Data Parsing Demonstration</h3>
+                        <p style="color: var(--text-muted); font-size: 0.88rem;">
+                            Demonstrating requirement fulfillment: Loading and parsing structured XML data from <code>data/nutrition-data.xml</code> using JavaScript <code>fetch()</code> and <code>DOMParser</code>.
+                        </p>
+                    </div>
+                    <button id="loadXmlBtn" class="btn btn-primary btn-sm">Load XML Data</button>
+                </div>
+                <div id="xmlOutput" class="xml-output-area" role="status" aria-live="polite">Click "Load XML Data" to parse the XML database and display live node values.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <strong>NutriWise</strong> - Nutrition & Healthy Eating Web Application
+                <p class="footer-academic">Department of Computer Science & Business Systems (CSBS)<br>Madhav Institute of Technology & Science (MITS), Gwalior (M.P.)</p>
+            </div>
+            <div>
+                <p>Student: <strong>Jay Jain</strong> (BTCB26O1028)</p>
+                <p>Mentor: <strong>Dr. Shradha Dubey</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriWise - Nutrition & Healthy Eating Guide</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">🥗</span>
+                <span>NutriWise</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="foods.html">Food Library</a></li>
+                <li><a href="nutrition.html">Balanced Diet</a></li>
+                <li><a href="meal-planner.html">Meal Planner</a></li>
+                <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+                <li>
+                    <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle colour theme" aria-pressed="false">🌙 Dark</button>
+                </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge">Smart Daily Wellness</span>
+                <h1 class="hero-title">A Practical Guide to Healthy Eating & Balanced Living</h1>
+                <p class="hero-desc">
+                    Discover nutritional facts for everyday Indian foods, estimate your daily calorie needs and view an example macronutrient split, and design customized healthy meal plans in seconds.
+                </p>
+                <div class="hero-actions">
+                    <a href="calorie-calculator.html" class="btn btn-primary">Calculate Your Calories</a>
+                    <a href="foods.html" class="btn btn-secondary">Explore Food Library</a>
+                </div>
+            </div>
+            <div class="hero-image-wrap">
+                <img src="assets/images/hero-food.svg" alt="Nutritious Balanced Bowl">
+            </div>
+        </div>
+    </section>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Main Project Features</h2>
+                <p class="section-subtitle">
+                    Designed to fulfill all academic requirements for the Web Technology Lab (Course Code: 30261107) using HTML5, CSS3, JavaScript, and XML.
+                </p>
+            </div>
+
+            <div class="grid-3">
+
+                <div class="card feature-card">
+                    <span class="feature-icon">🍎</span>
+                    <h3>Food Categories & Library</h3>
+                    <p>Browse approximate nutrient information and reference portions for staple grains, fruits, vegetables, proteins, and dairy foods.</p>
+                    <a href="foods.html" class="btn btn-secondary btn-sm">Browse Foods &rarr;</a>
+                </div>
+
+                <div class="card feature-card">
+                    <span class="feature-icon">⚖️</span>
+                    <h3>Calorie & BMR Calculator</h3>
+                    <p>Estimate your Basal Metabolic Rate and daily energy needs using the Mifflin-St Jeor equation.</p>
+                    <a href="calorie-calculator.html" class="btn btn-secondary btn-sm">Try Calculator &rarr;</a>
+                </div>
+
+                <div class="card feature-card">
+                    <span class="feature-icon">📋</span>
+                    <h3>Interactive Meal Planner</h3>
+                    <p>Build and balance your daily meals across Breakfast, Lunch, Dinner, and Snacks with real-time calorie and macronutrient tracking.</p>
+                    <a href="meal-planner.html" class="btn btn-secondary btn-sm">Plan Meals &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 32px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; align-items: center;">
+                <img src="assets/images/plate-guide.svg" alt="Balanced Plate Guide" style="max-width: 100%; border-radius: 8px;">
+                <div>
+                    <h3 style="color: var(--primary); font-size: 1.4rem; margin-bottom: 10px;">A Simple Balanced Plate Guide</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 14px;">
+                        This project uses a simple visual guide: half the plate for vegetables and fruits, one quarter for whole grains, and one quarter for protein-rich foods. Actual portions can vary with personal needs and food choices.
+                    </p>
+                    <a href="nutrition.html" class="btn btn-primary btn-sm">Learn More About Balanced Diets</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <strong>NutriWise</strong> - Nutrition & Healthy Eating Web Application
+                <p class="footer-academic">Department of Computer Science & Business Systems (CSBS)<br>Madhav Institute of Technology & Science (MITS), Gwalior (M.P.)</p>
+            </div>
+            <div>
+                <p>Student: <strong>Jay Jain</strong> (BTCB26O1028)</p>
+                <p>Mentor: <strong>Dr. Shradha Dubey</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

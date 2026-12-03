@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanced Diet & Nutrition Guide - NutriWise</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">🥗</span>
+                <span>NutriWise</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="foods.html">Food Library</a></li>
+                <li><a href="nutrition.html" class="active">Balanced Diet</a></li>
+                <li><a href="meal-planner.html">Meal Planner</a></li>
+                <li><a href="calorie-calculator.html">Calorie Calculator</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+                <li>
+                    <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle colour theme" aria-pressed="false">🌙 Dark</button>
+                </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Balanced Diet Guide & Nutrient Reference</h1>
+                <p class="section-subtitle">
+                    Learn about the roles of macronutrients and micronutrients in energy use, growth, and normal body functions.
+                </p>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px;">
+                <div class="hero-grid">
+                    <div>
+                        <h2 style="color: var(--primary); margin-bottom: 12px;">Visualizing the Healthy Eating Plate</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 14px;">
+                            The illustration below is a simple educational plate guide used in this project. It is a starting point, not a strict rule for every person or meal:
+                        </p>
+                        <ul style="padding-left: 20px; line-height: 1.8; color: var(--text-main);">
+                            <li><strong>50% Vegetables & Fruits:</strong> A colourful mix of vegetables and fruits provides fibre, water, vitamins, and minerals.</li>
+                            <li><strong>25% Whole Grains:</strong> Examples include oats, brown rice, whole-wheat roti, and millets.</li>
+                            <li><strong>25% Quality Protein:</strong> Examples include pulses, dal, paneer, eggs, poultry, or fish, depending on dietary preference.</li>
+                        </ul>
+                    </div>
+                    <div style="text-align: center;">
+                        <img src="assets/images/plate-guide.svg" alt="Plate Guide" class="plate-guide-img">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="text-align: left; margin-bottom: 16px;">
+                <h2 style="color: var(--primary); font-size: 1.4rem;">Macronutrient Reference Guide</h2>
+            </div>
+            <table class="nutrient-table">
+                <thead>
+                    <tr>
+                        <th>Macronutrient</th>
+                        <th>Energy Density</th>
+                        <th>Example Share Range</th>
+                        <th>Key Physiological Roles</th>
+                        <th>Healthy Dietary Sources</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Carbohydrates</strong></td>
+                        <td>4 kcal / gram</td>
+                        <td>45% – 55%</td>
+                        <td>Primary fuel for brain, nervous system, and physical work</td>
+                        <td>Oats, whole wheat, brown rice, fruits, sweet potatoes</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Proteins</strong></td>
+                        <td>4 kcal / gram</td>
+                        <td>20% – 25%</td>
+                        <td>Muscle repair, enzyme synthesis, antibodies, and hormone regulation</td>
+                        <td>Lentils (dal), paneer, chickpeas, eggs, chicken breast, curd</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fats</strong></td>
+                        <td>9 kcal / gram</td>
+                        <td>25% – 30%</td>
+                        <td>Cell membranes, absorption of fat-soluble vitamins (A, D, E, K)</td>
+                        <td>Almonds, walnuts, olive oil, seeds, mustard oil</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dietary Fiber</strong></td>
+                        <td>~2 kcal / gram</td>
+                        <td>25 – 35 g / day</td>
+                        <td>Digestive gut microbiome, healthy bowel motility, cholesterol control</td>
+                        <td>Vegetables, legumes, bran, chia seeds, whole fruits</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="calculator-note">The percentages and food examples in this guide are educational references. Individual food needs and portions vary by age, activity, health, and dietary preference.</p>
+
+            <div class="quiz-card">
+                <h3 style="color: var(--primary); margin-bottom: 8px;">🧠 Test Your Nutrition Knowledge</h3>
+                <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px;">
+                    Take this quick 3-question quiz to test your understanding of balanced diet fundamentals.
+                </p>
+
+                <div class="quiz-question">
+                    <p>1. Which macronutrient provides the body with its primary, sustained source of glucose for daily activity?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q1" value="a"> Fats</label>
+                        <label><input type="radio" name="q1" value="b"> Complex Carbohydrates</label>
+                        <label><input type="radio" name="q1" value="c"> Pure Sugar</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p>2. Which listed option is a source of plant protein?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q2" value="a"> White Rice</label>
+                        <label><input type="radio" name="q2" value="b"> Cooked Dal & Chickpeas</label>
+                        <label><input type="radio" name="q2" value="c"> Apple</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <p>3. According to the Healthy Balanced Plate model, what portion of your meal should be filled with vegetables and fruits?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q3" value="a"> Half of the plate (50%)</label>
+                        <label><input type="radio" name="q3" value="b"> One quarter (25%)</label>
+                        <label><input type="radio" name="q3" value="c"> Less than 10%</label>
+                    </div>
+                </div>
+
+                <button id="submitQuizBtn" class="btn btn-primary btn-sm">Submit Quiz Answers</button>
+                <div id="quizFeedback" class="quiz-feedback" role="status" aria-live="polite"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <strong>NutriWise</strong> - Nutrition & Healthy Eating Web Application
+                <p class="footer-academic">Department of Computer Science & Business Systems (CSBS)<br>Madhav Institute of Technology & Science (MITS), Gwalior (M.P.)</p>
+            </div>
+            <div>
+                <p>Student: <strong>Jay Jain</strong> (BTCB26O1028)</p>
+                <p>Mentor: <strong>Dr. Shradha Dubey</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

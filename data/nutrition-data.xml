@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nutritionDatabase version="1.0" updated="2026-11-24" basis="Approximate values per 100 g or 100 ml edible portion">
+  <food id="oats" name="Rolled oats" category="Grains" unit="g" calories="389" protein="16.9" carbs="66.3" fat="6.9" fiber="10.6">
+    <description>Whole-grain oats provide complex carbohydrates and dietary fibre.</description>
+    <tip>Pair oats with milk, fruit, nuts or seeds for a more varied breakfast.</tip>
+  </food>
+  <food id="rice" name="Cooked white rice" category="Grains" unit="g" calories="130" protein="2.7" carbs="28.2" fat="0.3" fiber="0.4">
+    <description>A familiar grain that supplies carbohydrate for energy.</description>
+    <tip>Combine rice with dal, beans, vegetables or another protein source.</tip>
+  </food>
+  <food id="chapati" name="Whole-wheat chapati" category="Grains" unit="g" calories="297" protein="9.0" carbs="55.0" fat="4.0" fiber="8.0">
+    <description>Whole-wheat flatbread contributes carbohydrates and fibre.</description>
+    <tip>Serve with vegetables and a protein-rich accompaniment.</tip>
+  </food>
+  <food id="banana" name="Banana" category="Fruits" unit="g" calories="89" protein="1.1" carbs="22.8" fat="0.3" fiber="2.6">
+    <description>A convenient fruit containing carbohydrate and potassium.</description>
+    <tip>Enjoy as a snack or add slices to oats or curd.</tip>
+  </food>
+  <food id="apple" name="Apple" category="Fruits" unit="g" calories="52" protein="0.3" carbs="13.8" fat="0.2" fiber="2.4">
+    <description>A fibre-containing fruit that is easy to carry.</description>
+    <tip>Eat the washed fruit with its skin when suitable.</tip>
+  </food>
+  <food id="milk" name="Cow's milk" category="Dairy" unit="ml" calories="61" protein="3.2" carbs="4.8" fat="3.3" fiber="0">
+    <description>Milk provides protein, carbohydrate and calcium.</description>
+    <tip>Choose a type that fits your dietary needs and tolerance.</tip>
+  </food>
+  <food id="curd" name="Plain curd" category="Dairy" unit="g" calories="61" protein="3.5" carbs="4.7" fat="3.3" fiber="0">
+    <description>Plain curd is a dairy food containing protein and calcium.</description>
+    <tip>Prefer plain curd over heavily sweetened flavoured varieties for everyday use.</tip>
+  </food>
+  <food id="paneer" name="Paneer" category="Protein" unit="g" calories="265" protein="18.3" carbs="1.2" fat="20.8" fiber="0">
+    <description>Paneer is a protein-containing dairy food commonly used in Indian meals.</description>
+    <tip>Combine paneer with vegetables and a grain for a more complete meal.</tip>
+  </food>
+  <food id="dal" name="Cooked lentils (dal)" category="Protein" unit="g" calories="116" protein="9.0" carbs="20.1" fat="0.4" fiber="7.9">
+    <description>Cooked lentils provide plant protein, carbohydrate and fibre.</description>
+    <tip>Use different pulses across the week for variety.</tip>
+  </food>
+  <food id="chickpeas" name="Boiled chickpeas" category="Protein" unit="g" calories="164" protein="8.9" carbs="27.4" fat="2.6" fiber="7.6">
+    <description>Chickpeas supply plant protein, carbohydrate and dietary fibre.</description>
+    <tip>Add to salads, curries or wraps.</tip>
+  </food>
+  <food id="egg" name="Whole egg" category="Protein" unit="g" calories="155" protein="13.0" carbs="1.1" fat="11.0" fiber="0">
+    <description>Eggs provide complete protein and several micronutrients.</description>
+    <tip>Cook thoroughly and include them only if they fit your dietary preference.</tip>
+  </food>
+  <food id="almonds" name="Almonds" category="Protein" unit="g" calories="579" protein="21.2" carbs="21.6" fat="49.9" fiber="12.5">
+    <description>Almonds are energy-dense nuts containing unsaturated fats and fibre.</description>
+    <tip>A small portion can add texture and energy to a meal or snack.</tip>
+  </food>
+  <food id="spinach" name="Spinach" category="Vegetables" unit="g" calories="23" protein="2.9" carbs="3.6" fat="0.4" fiber="2.2">
+    <description>Spinach is a low-energy vegetable that contributes folate and other micronutrients.</description>
+    <tip>Wash leafy vegetables carefully and cook or serve them safely.</tip>
+  </food>
+  <food id="carrot" name="Carrot" category="Vegetables" unit="g" calories="41" protein="0.9" carbs="9.6" fat="0.2" fiber="2.8">
+    <description>Carrots provide fibre and beta-carotene.</description>
+    <tip>Use raw, steamed or cooked carrots to add colour to meals.</tip>
+  </food>
+  <food id="chicken" name="Cooked chicken breast" category="Protein" unit="g" calories="165" protein="31.0" carbs="0" fat="3.6" fiber="0">
+    <description>Cooked chicken breast is a lean animal-protein option.</description>
+    <tip>Cook thoroughly and keep raw poultry separate from ready-to-eat foods.</tip>
+  </food>
+</nutritionDatabase>
